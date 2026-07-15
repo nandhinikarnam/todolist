@@ -1,0 +1,10 @@
+{
+  "history": [
+    {
+      "username": "Nithya",
+      "question": " Help me draft a campus navigation guide",
+      "answer": "👋 **Welcome to the SmartCampusAI Assistant!**\n\nThis application is running in **Demo Mode** because a valid `OPENAI_API_KEY` was not detected in the `.env` file.\n\n### How to Enable Live AI:\n1. Open the project root folder.\n2. Edit the `.env` file.\n3. Replace `your_api_key_here` with your actual OpenAI API Key.\n4. Save the file and query again!\n\n**Demo Response to your prompt** (*' Help me draft a campus navigation guide'*):\nIn a production deployment, I would process this prompt and give you campus navigation tips, research support, schedule planning, or administrative advice instantly! ",
+      "time": "2026-07-15 12:44"
+    }
+  ]
+}

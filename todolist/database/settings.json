@@ -1,0 +1,9 @@
+{
+  "settings": {
+    "Nithya": {
+      "theme": "Dark Mode",
+      "model": "gpt-4o-mini",
+      "notifications": true
+    }
+  }
+}
